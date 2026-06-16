@@ -2,10 +2,12 @@ import { socialLinks, profilePhoto } from '../data/content'
 
 export function Hero() {
   return (
-    <section id="hero" className="min-h-screen flex flex-col md:flex-row">
+    <section id="hero" className="min-h-screen flex items-center justify-center bg-[#0d1117]">
+
+      <div className="w-full h-full flex flex-col md:flex-row">
 
       {/* ── Left: Content ── */}
-      <div className="flex-1 flex flex-col justify-center px-6 pt-16 pb-16 md:pt-10 bg-[#0d1117]">
+      <div className="flex-1 flex flex-col justify-center px-6 pt-16 pb-16 md:pt-10">
         <div className="mx-auto md:ml-auto max-w-md pr-0 flex flex-col">
 
         {/* Available badge */}
@@ -51,7 +53,7 @@ export function Hero() {
       </div>
 
       {/* ── Right: Photo ── */}
-      <div className="w-full h-80 md:h-auto md:w-[45%] relative overflow-hidden bg-[#0d1117]">
+      <div className="w-full h-80 md:h-auto md:w-[45%] relative overflow-hidden">
         {profilePhoto ? (
           <>
             {/* Green glow behind photo */}
@@ -72,6 +74,8 @@ export function Hero() {
             <span className="text-8xl font-bold text-[#10b981]/20">K</span>
           </div>
         )}
+      </div>
+
       </div>
 
     </section>

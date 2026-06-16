@@ -8,10 +8,10 @@ export function StudentLife() {
   const [startIndex, setStartIndex] = useState(0)
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [lightboxIndex, setLightboxIndex] = useState(0)
-  const [visible, setVisible] = useState(window.innerWidth < 768 ? 2 : 4)
+  const [visible, setVisible] = useState(window.innerWidth < 768 ? 1 : 2)
 
   useEffect(() => {
-    const onResize = () => setVisible(window.innerWidth < 768 ? 2 : 4)
+    const onResize = () => setVisible(window.innerWidth < 768 ? 1 : 2)
     window.addEventListener('resize', onResize)
     return () => window.removeEventListener('resize', onResize)
   }, [])
@@ -47,7 +47,7 @@ export function StudentLife() {
               <div key={i} className="flex-shrink-0 px-1.5" style={{ width: `${100 / visible}%` }}>
                 <button
                   onClick={() => openPhoto(i)}
-                  className="w-full aspect-square rounded-xl overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#10b981] group"
+                  className="w-full aspect-[4/3] rounded-xl overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#10b981] group"
                   aria-label={photo.alt}
                 >
                   {photo.src ? (
