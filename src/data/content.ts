@@ -45,7 +45,7 @@ export const projects: Project[] = [
     description:
       'City health card scheduling system for Panabo City Health Office. Features SARIMA predictive analytics, geo heatmaps, and multilingual support (EN / TL / BIS).',
     tags: ['React', 'TypeScript', 'Supabase', 'SARIMA', 'GeoAnalytics'],
-    image: healthCardGoImg,
+    image: vendorPortalImg,
     liveUrl: undefined,
     githubUrl: undefined,
   },
@@ -55,7 +55,7 @@ export const projects: Project[] = [
     description:
       'Vendor billing, contracts, subscriptions, and procurement tracking with automated workflows and real-time PowerBI dashboards.',
     tags: ['Power Apps', 'Power Automate', 'SharePoint', 'PowerBI'],
-    image: vendorPortalImg,
+    image: healthCardGoImg,
     liveUrl: undefined,
     githubUrl: undefined,
   },
