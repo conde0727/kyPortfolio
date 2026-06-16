@@ -3,16 +3,14 @@ export interface Project {
   title: string
   description: string
   tags: string[]
+  image?: string
   liveUrl?: string
   githubUrl?: string
 }
 
 export interface Certificate {
-  emoji: string
   name: string
-  issuer: string
-  year: string
-  url?: string
+  image: string // path to certificate image, e.g. import from assets/certs/
 }
 
 export interface Skill {
@@ -33,4 +31,10 @@ export interface Goal {
 export interface Photo {
   src: string
   alt: string
+}
+
+export interface Service {
+  emoji: string
+  title: string
+  description: string
 }
