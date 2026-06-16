@@ -62,7 +62,7 @@ export function Hero() {
             <img
               src={profilePhoto}
               alt="Kyla Marie S. Conde"
-              className="relative w-full h-full object-contain object-left-bottom"
+              className="relative w-full h-full object-contain object-center md:object-left-bottom"
             />
             {/* Soft bottom fade */}
             <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#0d1117] to-transparent" />
